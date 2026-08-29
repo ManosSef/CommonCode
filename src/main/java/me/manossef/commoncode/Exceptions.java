@@ -7,11 +7,11 @@ public class Exceptions {
     }
 
     public static void feedback(Throwable exception) {
-        System.err.println(exception.getClass().getName() + ": " + exception.getMessage());
+        System.err.println(exception.toString());
     }
 
     public static void feedback(String message, Throwable exception) {
-        System.err.println(message + " (" + exception.getClass().getName() + ": " + exception.getMessage() + ")");
+        System.err.println(message + " (" + exception + ")");
     }
 
     public static void feedbackIO(IOException exception) {
